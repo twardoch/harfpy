@@ -6,6 +6,7 @@ All notable changes to this fork are documented here. This project follows
 ## [Unreleased]
 
 ### Added
+
 - Modern PEP 621 packaging via `pyproject.toml` (hatchling + hatch-vcs), making
   the module installable with `pip install git+…`. The upstream `setup.py` is
   retained for reference.
@@ -18,5 +19,6 @@ All notable changes to this fork are documented here. This project follows
 - Project icon at `docs/assets/icon.png`.
 
 ### Notes
+
 - The binding code in `harfbuzz.py` is unchanged upstream work by Lawrence
   D'Oliveiro; this fork only adds scaffolding and documentation.

@@ -918,9 +918,7 @@ def def_struct_class(name, ctname, conv=None, extra=None, init_defaults=None):
             # end for
             unrecognized = ", ".join(k for k in kwargs)
             if len(unrecognized) != 0:
-                raise TypeError(
-                    f"unrecognized fields for {name}: {unrecognized}"
-                )
+                raise TypeError(f"unrecognized fields for {name}: {unrecognized}")
             # end if
 
         # end __init__
@@ -4894,7 +4892,8 @@ class Font:
             raise TypeError("new_parent must be None or a Font")
         # end if
         hb.hb_font_set_parent(
-            self._hbobj, (lambda: None, lambda: new_parent._hbobj)[new_parent is not None]()
+            self._hbobj,
+            (lambda: None, lambda: new_parent._hbobj)[new_parent is not None](),
         )
 
     # end parent
